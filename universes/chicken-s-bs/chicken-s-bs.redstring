@@ -249,10 +249,10 @@
   "format": "redstring-v4.1.0",
   "metadata": {
     "version": "4.1.0",
-    "created": "2026-12-05T21:23:02.907Z",
-    "modified": "2026-12-05T21:23:02.907Z",
+    "created": "2026-12-05T21:23:22.910Z",
+    "modified": "2026-12-05T21:23:22.910Z",
     "universeSlug": "chicken-s-bs",
-    "title": "New Thing",
+    "title": "Thing",
     "description": "",
     "domain": null,
     "userURIs": null,
@@ -301,7 +301,11 @@
         },
         "name": "Thing",
         "description": "The base type for all things. Things are nodes, ideas, nouns, concepts, objects, whatever you want them to be. They will always be at the bottom of the abstraction stack. They are the \"atoms\" of your Redstring universe.",
-        "rdfs:seeAlso": [],
+        "rdfs:seeAlso": [
+          "https://en.wikipedia.org/wiki/Thing",
+          "http://dbpedia.org/resource/Thing",
+          "http://www.wikidata.org/entity/Q12452291"
+        ],
         "rdfs:isDefinedBy": {
           "@id": "https://redstring.io"
         },
@@ -315,17 +319,48 @@
         "redstring:visualProperties": {
           "redstring:cognitiveColor": "#8B0000"
         },
-        "redstring:definitionGraphIds": [],
+        "redstring:definitionGraphIds": [
+          "d1e2eee4-e86b-499d-843c-93f81f709f83"
+        ],
         "redstring:typeNodeId": null,
         "redstring:citations": [],
         "redstring:createdAt": "2026-12-05T21:23:02.443Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-05T21:23:02.907Z"
+          "redstring:lastViewed": "2026-12-05T21:23:22.910Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
-        "redstring:semanticMetadata": null
+        "redstring:semanticMetadata": {
+          "linkConfirmations": {
+            "https://en.wikipedia.org/wiki/Thing": {
+              "state": "auto",
+              "by": "auto",
+              "at": "2026-12-05T21:23:18.955Z"
+            },
+            "http://dbpedia.org/resource/Thing": {
+              "state": "auto",
+              "by": "auto",
+              "at": "2026-12-05T21:23:18.955Z"
+            },
+            "http://www.wikidata.org/entity/Q12452291": {
+              "state": "auto",
+              "by": "auto",
+              "at": "2026-12-05T21:23:18.955Z"
+            }
+          }
+        },
+        "skos:closeMatch": [
+          {
+            "@id": "https://en.wikipedia.org/wiki/Thing"
+          },
+          {
+            "@id": "http://dbpedia.org/resource/Thing"
+          },
+          {
+            "@id": "http://www.wikidata.org/entity/Q12452291"
+          }
+        ]
       }
     }
   },
@@ -334,7 +369,23 @@
     "@id": "urn:redstring:space:graphs",
     "rdfs:label": "Redstring Spatial Graphs",
     "rdfs:comment": "Collection of positioned instances within spatial graphs",
-    "graphs": {}
+    "graphs": {
+      "d1e2eee4-e86b-499d-843c-93f81f709f83": {
+        "@type": "redstring:SpatialGraph",
+        "@id": "urn:uuid:d1e2eee4-e86b-499d-843c-93f81f709f83",
+        "rdfs:label": "Thing",
+        "rdfs:comment": "",
+        "redstring:definingNodeIds": [
+          "base-thing-prototype"
+        ],
+        "redstring:edgeIds": [],
+        "redstring:directed": true,
+        "redstring:color": "#8B0000",
+        "redstring:instances": {},
+        "redstring:groups": {},
+        "redstring:edges": {}
+      }
+    }
   },
   "globalSpatialContext": {
     "@type": "redstring:SpatialContext",
@@ -350,7 +401,9 @@
   },
   "userInterface": {
     "@type": "redstring:UserInterfaceState",
-    "redstring:openGraphIds": [],
+    "redstring:openGraphIds": [
+      "d1e2eee4-e86b-499d-843c-93f81f709f83"
+    ],
     "redstring:savedNodeIds": [
       "base-thing-prototype"
     ],
@@ -359,8 +412,35 @@
     "redstring:wizardGoalsByConversation": {},
     "redstring:mergeDismissals": {}
   },
-  "graphLayouts": {},
-  "graphSummaries": {},
+  "graphLayouts": {
+    "d1e2eee4-e86b-499d-843c-93f81f709f83": {
+      "nodes": {},
+      "metadata": {
+        "nodeCount": 0,
+        "edgeCount": 0,
+        "boundingBox": null,
+        "centroid": null,
+        "computedAt": 1796505802910,
+        "truncated": false
+      }
+    }
+  },
+  "graphSummaries": {
+    "d1e2eee4-e86b-499d-843c-93f81f709f83": {
+      "id": "d1e2eee4-e86b-499d-843c-93f81f709f83",
+      "name": "Thing",
+      "description": "",
+      "nodeCount": 0,
+      "edgeCount": 0,
+      "density": 0,
+      "quality": "empty",
+      "score": 0,
+      "nodes": [],
+      "edges": [],
+      "text": "Graph: Thing (d1e2eee4-e86b-499d-843c-93f81f709f83)\nNodes (0 total):\n\nEdges (0 total):",
+      "computedAt": 1796505802910
+    }
+  },
   "edgePrototypes": {
     "base-connection-prototype": {
       "id": "base-connection-prototype",
