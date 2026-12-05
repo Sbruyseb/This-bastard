@@ -249,8 +249,8 @@
   "format": "redstring-v4.1.0",
   "metadata": {
     "version": "4.1.0",
-    "created": "2026-12-05T21:23:58.388Z",
-    "modified": "2026-12-05T21:23:58.388Z",
+    "created": "2026-12-05T21:24:37.910Z",
+    "modified": "2026-12-05T21:24:37.910Z",
     "universeSlug": "chicken-s-bs",
     "title": "World isn't real?",
     "description": "",
@@ -327,7 +327,7 @@
         "redstring:createdAt": "2026-12-05T21:23:02.443Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-05T21:23:58.388Z"
+          "redstring:lastViewed": "2026-12-05T21:24:37.910Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -402,7 +402,7 @@
         "redstring:createdAt": "2026-12-05T21:23:53.710Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-05T21:23:58.388Z"
+          "redstring:lastViewed": "2026-12-05T21:24:37.910Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -450,7 +450,50 @@
         "redstring:edgeIds": [],
         "redstring:directed": true,
         "redstring:color": "#8B0000",
-        "redstring:instances": {},
+        "redstring:instances": {
+          "12b464c6-2d82-4202-9928-c02f5c9fe8db": {
+            "@type": "redstring:Instance",
+            "@id": "urn:uuid:12b464c6-2d82-4202-9928-c02f5c9fe8db",
+            "rdf:type": {
+              "@id": "urn:redstring:id:base-thing-prototype"
+            },
+            "rdfs:label": null,
+            "rdfs:comment": null,
+            "redstring:containedIn": {
+              "@id": "urn:uuid:d1e2eee4-e86b-499d-843c-93f81f709f83"
+            },
+            "redstring:spatialContext": {
+              "redstring:xCoordinate": -585.9199211120606,
+              "redstring:yCoordinate": 64.5,
+              "redstring:spatialScale": 1
+            },
+            "redstring:visualProperties": {},
+            "redstring:prototypeId": "base-thing-prototype",
+            "redstring:isGroupAnchor": false,
+            "redstring:anchorForGroupId": null
+          },
+          "22bfadff-5d70-4f34-9844-5933f22bc835": {
+            "@type": "redstring:Instance",
+            "@id": "urn:uuid:22bfadff-5d70-4f34-9844-5933f22bc835",
+            "rdf:type": {
+              "@id": "urn:uuid:a5534687-289f-45e7-b91c-4a8f6cf1f404"
+            },
+            "rdfs:label": null,
+            "rdfs:comment": null,
+            "redstring:containedIn": {
+              "@id": "urn:uuid:d1e2eee4-e86b-499d-843c-93f81f709f83"
+            },
+            "redstring:spatialContext": {
+              "redstring:xCoordinate": 114.5,
+              "redstring:yCoordinate": -118,
+              "redstring:spatialScale": 1
+            },
+            "redstring:visualProperties": {},
+            "redstring:prototypeId": "a5534687-289f-45e7-b91c-4a8f6cf1f404",
+            "redstring:isGroupAnchor": false,
+            "redstring:anchorForGroupId": null
+          }
+        },
         "redstring:groups": {},
         "redstring:edges": {}
       },
@@ -500,13 +543,34 @@
   },
   "graphLayouts": {
     "d1e2eee4-e86b-499d-843c-93f81f709f83": {
-      "nodes": {},
+      "nodes": {
+        "12b464c6-2d82-4202-9928-c02f5c9fe8db": {
+          "x": -585.9199211120606,
+          "y": 64.5,
+          "scale": 1,
+          "prototypeId": "base-thing-prototype"
+        },
+        "22bfadff-5d70-4f34-9844-5933f22bc835": {
+          "x": 114.5,
+          "y": -118,
+          "scale": 1,
+          "prototypeId": "a5534687-289f-45e7-b91c-4a8f6cf1f404"
+        }
+      },
       "metadata": {
-        "nodeCount": 0,
+        "nodeCount": 2,
         "edgeCount": 0,
-        "boundingBox": null,
-        "centroid": null,
-        "computedAt": 1796505838388,
+        "boundingBox": {
+          "minX": -585.9199211120606,
+          "minY": -118,
+          "maxX": 114.5,
+          "maxY": 64.5
+        },
+        "centroid": {
+          "x": -235.7099605560303,
+          "y": -26.75
+        },
+        "computedAt": 1796505877910,
         "truncated": false
       }
     },
@@ -517,7 +581,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1796505838388,
+        "computedAt": 1796505877910,
         "truncated": false
       }
     }
@@ -527,15 +591,26 @@
       "id": "d1e2eee4-e86b-499d-843c-93f81f709f83",
       "name": "World isn't real?",
       "description": "",
-      "nodeCount": 0,
+      "nodeCount": 2,
       "edgeCount": 0,
       "density": 0,
-      "quality": "empty",
-      "score": 0,
-      "nodes": [],
+      "quality": "disconnected",
+      "score": 5,
+      "nodes": [
+        {
+          "id": "12b464c6-2d82-4202-9928-c02f5c9fe8db",
+          "prototypeId": "base-thing-prototype",
+          "name": "World isn't real?"
+        },
+        {
+          "id": "22bfadff-5d70-4f34-9844-5933f22bc835",
+          "prototypeId": "a5534687-289f-45e7-b91c-4a8f6cf1f404",
+          "name": "AJ saying the world is a dream"
+        }
+      ],
       "edges": [],
-      "text": "Graph: World isn't real? (d1e2eee4-e86b-499d-843c-93f81f709f83)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1796505838388
+      "text": "Graph: World isn't real? (d1e2eee4-e86b-499d-843c-93f81f709f83)\nNodes (2 total):\n- World isn't real? [12b464c6-2d82-4202-9928-c02f5c9fe8db]\n- AJ saying the world is a dream [22bfadff-5d70-4f34-9844-5933f22bc835]\n\nEdges (0 total):",
+      "computedAt": 1796505877910
     },
     "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1": {
       "id": "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1",
@@ -549,7 +624,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: AJ saying the world is a dream (0cd8a44b-5c7f-4219-bda7-0b839f3d86a1)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1796505838388
+      "computedAt": 1796505877910
     }
   },
   "edgePrototypes": {
