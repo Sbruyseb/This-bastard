@@ -249,8 +249,8 @@
   "format": "redstring-v4.1.0",
   "metadata": {
     "version": "4.1.0",
-    "created": "2026-12-05T21:25:27.910Z",
-    "modified": "2026-12-05T21:25:27.910Z",
+    "created": "2026-12-05T21:26:24.163Z",
+    "modified": "2026-12-05T21:26:24.163Z",
     "universeSlug": "chicken-s-bs",
     "title": "World isn't real?",
     "description": "",
@@ -327,7 +327,7 @@
         "redstring:createdAt": "2026-12-05T21:23:02.443Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-05T21:25:27.910Z"
+          "redstring:lastViewed": "2026-12-05T21:26:24.162Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -402,7 +402,7 @@
         "redstring:createdAt": "2026-12-05T21:23:53.710Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-05T21:25:27.910Z"
+          "redstring:lastViewed": "2026-12-05T21:26:24.162Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -425,6 +425,60 @@
             "@id": "https://en.wikipedia.org/wiki/AJ%20Lee"
           }
         ],
+        "skos:broader": [
+          {
+            "@id": "urn:redstring:id:base-thing-prototype"
+          }
+        ]
+      },
+      "4b392490-6553-4980-9219-1c7db4925e7d": {
+        "@type": [
+          "redstring:Prototype",
+          "rdfs:Class",
+          "schema:Thing",
+          "skos:Concept"
+        ],
+        "@id": "urn:uuid:4b392490-6553-4980-9219-1c7db4925e7d",
+        "rdfs:label": "Lore implications",
+        "rdfs:comment": "",
+        "skos:prefLabel": "Lore implications",
+        "skos:inScheme": {
+          "@id": "urn:redstring:scheme"
+        },
+        "name": "Lore implications",
+        "description": "",
+        "rdfs:seeAlso": [],
+        "rdfs:isDefinedBy": {
+          "@id": "https://redstring.io"
+        },
+        "rdfs:subClassOf": null,
+        "owl:equivalentClass": [],
+        "redstring:spatialContext": {
+          "redstring:xCoordinate": 0,
+          "redstring:yCoordinate": 0,
+          "redstring:spatialScale": 1
+        },
+        "redstring:visualProperties": {
+          "redstring:cognitiveColor": "#8B0000"
+        },
+        "redstring:definitionGraphIds": [
+          "30acaa97-310f-46cd-a8fa-30a2ad0d8f37"
+        ],
+        "redstring:typeNodeId": null,
+        "redstring:citations": [],
+        "redstring:createdAt": "2026-12-05T21:26:01.111Z",
+        "redstring:cognitiveProperties": {
+          "redstring:bookmarked": true,
+          "redstring:lastViewed": "2026-12-05T21:26:24.162Z"
+        },
+        "redstring:abstractionChains": {
+          "Generalization Axis": [
+            "4b392490-6553-4980-9219-1c7db4925e7d",
+            "base-thing-prototype"
+          ]
+        },
+        "redstring:agentConfig": null,
+        "redstring:semanticMetadata": null,
         "skos:broader": [
           {
             "@id": "urn:redstring:id:base-thing-prototype"
@@ -503,38 +557,16 @@
             "sourceId": "12b464c6-2d82-4202-9928-c02f5c9fe8db",
             "destinationId": "22bfadff-5d70-4f34-9844-5933f22bc835",
             "typeNodeId": "base-connection-prototype",
+            "definitionNodeIds": [
+              "4b392490-6553-4980-9219-1c7db4925e7d"
+            ],
             "directionality": {
               "arrowsToward": []
             },
-            "rdfStatements": [
-              {
-                "@type": "Statement",
-                "subject": {
-                  "@id": "urn:redstring:id:base-thing-prototype"
-                },
-                "predicate": {
-                  "@id": "urn:redstring:id:base-connection-prototype"
-                },
-                "object": {
-                  "@id": "urn:uuid:a5534687-289f-45e7-b91c-4a8f6cf1f404"
-                }
-              },
-              {
-                "@type": "Statement",
-                "subject": {
-                  "@id": "urn:uuid:a5534687-289f-45e7-b91c-4a8f6cf1f404"
-                },
-                "predicate": {
-                  "@id": "urn:redstring:id:base-connection-prototype"
-                },
-                "object": {
-                  "@id": "urn:redstring:id:base-thing-prototype"
-                }
-              }
-            ],
+            "rdfStatements": null,
             "sourcePrototypeId": "base-thing-prototype",
             "destinationPrototypeId": "a5534687-289f-45e7-b91c-4a8f6cf1f404",
-            "predicatePrototypeId": "base-connection-prototype"
+            "predicatePrototypeId": null
           }
         }
       },
@@ -548,6 +580,21 @@
         ],
         "redstring:edgeIds": [],
         "redstring:directed": false,
+        "redstring:color": "#8B0000",
+        "redstring:instances": {},
+        "redstring:groups": {},
+        "redstring:edges": {}
+      },
+      "30acaa97-310f-46cd-a8fa-30a2ad0d8f37": {
+        "@type": "redstring:SpatialGraph",
+        "@id": "urn:uuid:30acaa97-310f-46cd-a8fa-30a2ad0d8f37",
+        "rdfs:label": "Lore implications",
+        "rdfs:comment": "",
+        "redstring:definingNodeIds": [
+          "4b392490-6553-4980-9219-1c7db4925e7d"
+        ],
+        "redstring:edgeIds": [],
+        "redstring:directed": true,
         "redstring:color": "#8B0000",
         "redstring:instances": {},
         "redstring:groups": {},
@@ -571,11 +618,13 @@
     "@type": "redstring:UserInterfaceState",
     "redstring:openGraphIds": [
       "d1e2eee4-e86b-499d-843c-93f81f709f83",
+      "30acaa97-310f-46cd-a8fa-30a2ad0d8f37",
       "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1"
     ],
     "redstring:savedNodeIds": [
       "base-thing-prototype",
-      "a5534687-289f-45e7-b91c-4a8f6cf1f404"
+      "a5534687-289f-45e7-b91c-4a8f6cf1f404",
+      "4b392490-6553-4980-9219-1c7db4925e7d"
     ],
     "redstring:savedGraphIds": [],
     "redstring:wizardPlansByConversation": {},
@@ -611,7 +660,7 @@
           "x": -235.7099605560303,
           "y": -26.75
         },
-        "computedAt": 1796505927910,
+        "computedAt": 1796505984162,
         "truncated": false
       }
     },
@@ -622,7 +671,18 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1796505927910,
+        "computedAt": 1796505984162,
+        "truncated": false
+      }
+    },
+    "30acaa97-310f-46cd-a8fa-30a2ad0d8f37": {
+      "nodes": {},
+      "metadata": {
+        "nodeCount": 0,
+        "edgeCount": 0,
+        "boundingBox": null,
+        "centroid": null,
+        "computedAt": 1796505984162,
         "truncated": false
       }
     }
@@ -660,7 +720,7 @@
         }
       ],
       "text": "Graph: World isn't real? (d1e2eee4-e86b-499d-843c-93f81f709f83)\nNodes (2 total):\n- World isn't real? [12b464c6-2d82-4202-9928-c02f5c9fe8db]\n- AJ saying the world is a dream [22bfadff-5d70-4f34-9844-5933f22bc835]\n\nEdges (1 total):\n- World isn't real? → AJ saying the world is a dream (base-connection-prototype)",
-      "computedAt": 1796505927910
+      "computedAt": 1796505984162
     },
     "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1": {
       "id": "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1",
@@ -674,7 +734,21 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: AJ saying the world is a dream (0cd8a44b-5c7f-4219-bda7-0b839f3d86a1)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1796505927910
+      "computedAt": 1796505984162
+    },
+    "30acaa97-310f-46cd-a8fa-30a2ad0d8f37": {
+      "id": "30acaa97-310f-46cd-a8fa-30a2ad0d8f37",
+      "name": "Lore implications",
+      "description": "",
+      "nodeCount": 0,
+      "edgeCount": 0,
+      "density": 0,
+      "quality": "empty",
+      "score": 0,
+      "nodes": [],
+      "edges": [],
+      "text": "Graph: Lore implications (30acaa97-310f-46cd-a8fa-30a2ad0d8f37)\nNodes (0 total):\n\nEdges (0 total):",
+      "computedAt": 1796505984162
     }
   },
   "edgePrototypes": {
