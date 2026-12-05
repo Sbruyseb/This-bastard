@@ -249,8 +249,8 @@
   "format": "redstring-v4.1.0",
   "metadata": {
     "version": "4.1.0",
-    "created": "2026-12-05T21:28:07.931Z",
-    "modified": "2026-12-05T21:28:07.931Z",
+    "created": "2026-12-05T21:28:23.062Z",
+    "modified": "2026-12-05T21:28:23.062Z",
     "universeSlug": "chicken-s-bs",
     "title": "World isn't real?",
     "description": "",
@@ -327,7 +327,7 @@
         "redstring:createdAt": "2026-12-05T21:23:02.443Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-05T21:28:07.931Z"
+          "redstring:lastViewed": "2026-12-05T21:28:23.062Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -402,7 +402,7 @@
         "redstring:createdAt": "2026-12-05T21:23:53.710Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-05T21:28:07.931Z"
+          "redstring:lastViewed": "2026-12-05T21:28:23.062Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -471,7 +471,7 @@
         "redstring:createdAt": "2026-12-05T21:26:01.111Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-05T21:28:07.931Z"
+          "redstring:lastViewed": "2026-12-05T21:28:23.062Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -538,11 +538,65 @@
         "redstring:createdAt": "2026-12-05T21:27:31.515Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-05T21:28:07.931Z"
+          "redstring:lastViewed": "2026-12-05T21:28:23.062Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
             "3fc9588c-7dae-49bc-a334-2a59bbff9a29",
+            "base-thing-prototype"
+          ]
+        },
+        "redstring:agentConfig": null,
+        "redstring:semanticMetadata": null,
+        "skos:broader": [
+          {
+            "@id": "urn:redstring:id:base-thing-prototype"
+          }
+        ]
+      },
+      "f33394f2-924e-4139-9f24-e82ac969a764": {
+        "@type": [
+          "redstring:Prototype",
+          "rdfs:Class",
+          "schema:Thing",
+          "skos:Concept"
+        ],
+        "@id": "urn:uuid:f33394f2-924e-4139-9f24-e82ac969a764",
+        "rdfs:label": "catherine is a vampire, supposed to be extinct?",
+        "rdfs:comment": "",
+        "skos:prefLabel": "catherine is a vampire, supposed to be extinct?",
+        "skos:inScheme": {
+          "@id": "urn:redstring:scheme"
+        },
+        "name": "catherine is a vampire, supposed to be extinct?",
+        "description": "",
+        "rdfs:seeAlso": [],
+        "rdfs:isDefinedBy": {
+          "@id": "https://redstring.io"
+        },
+        "rdfs:subClassOf": {
+          "@id": "urn:redstring:id:base-thing-prototype"
+        },
+        "owl:equivalentClass": [],
+        "redstring:spatialContext": {
+          "redstring:xCoordinate": 0,
+          "redstring:yCoordinate": 0,
+          "redstring:spatialScale": 1
+        },
+        "redstring:visualProperties": {
+          "redstring:cognitiveColor": "#8B0000"
+        },
+        "redstring:definitionGraphIds": [],
+        "redstring:typeNodeId": "base-thing-prototype",
+        "redstring:citations": [],
+        "redstring:createdAt": "2026-12-05T21:28:10.535Z",
+        "redstring:cognitiveProperties": {
+          "redstring:bookmarked": true,
+          "redstring:lastViewed": "2026-12-05T21:28:23.062Z"
+        },
+        "redstring:abstractionChains": {
+          "Generalization Axis": [
+            "f33394f2-924e-4139-9f24-e82ac969a764",
             "base-thing-prototype"
           ]
         },
@@ -686,6 +740,27 @@
             "redstring:prototypeId": "a5534687-289f-45e7-b91c-4a8f6cf1f404",
             "redstring:isGroupAnchor": false,
             "redstring:anchorForGroupId": null
+          },
+          "cc70e89d-970d-4229-880b-58884b527628": {
+            "@type": "redstring:Instance",
+            "@id": "urn:uuid:cc70e89d-970d-4229-880b-58884b527628",
+            "rdf:type": {
+              "@id": "urn:uuid:f33394f2-924e-4139-9f24-e82ac969a764"
+            },
+            "rdfs:label": null,
+            "rdfs:comment": null,
+            "redstring:containedIn": {
+              "@id": "urn:uuid:30acaa97-310f-46cd-a8fa-30a2ad0d8f37"
+            },
+            "redstring:spatialContext": {
+              "redstring:xCoordinate": -930.7237603381218,
+              "redstring:yCoordinate": -311.6827385414581,
+              "redstring:spatialScale": 1
+            },
+            "redstring:visualProperties": {},
+            "redstring:prototypeId": "f33394f2-924e-4139-9f24-e82ac969a764",
+            "redstring:isGroupAnchor": false,
+            "redstring:anchorForGroupId": null
           }
         },
         "redstring:groups": {},
@@ -716,7 +791,8 @@
       "base-thing-prototype",
       "a5534687-289f-45e7-b91c-4a8f6cf1f404",
       "4b392490-6553-4980-9219-1c7db4925e7d",
-      "3fc9588c-7dae-49bc-a334-2a59bbff9a29"
+      "3fc9588c-7dae-49bc-a334-2a59bbff9a29",
+      "f33394f2-924e-4139-9f24-e82ac969a764"
     ],
     "redstring:savedGraphIds": [],
     "redstring:wizardPlansByConversation": {},
@@ -752,7 +828,7 @@
           "x": -693.1350086603212,
           "y": -379.8555193457323
         },
-        "computedAt": 1796506087931,
+        "computedAt": 1796506103062,
         "truncated": false
       }
     },
@@ -763,7 +839,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1796506087931,
+        "computedAt": 1796506103062,
         "truncated": false
       }
     },
@@ -774,22 +850,28 @@
           "y": -401,
           "scale": 1,
           "prototypeId": "a5534687-289f-45e7-b91c-4a8f6cf1f404"
+        },
+        "cc70e89d-970d-4229-880b-58884b527628": {
+          "x": -930.7237603381218,
+          "y": -311.6827385414581,
+          "scale": 1,
+          "prototypeId": "f33394f2-924e-4139-9f24-e82ac969a764"
         }
       },
       "metadata": {
-        "nodeCount": 1,
+        "nodeCount": 2,
         "edgeCount": 0,
         "boundingBox": {
-          "minX": -470.5,
+          "minX": -930.7237603381218,
           "minY": -401,
           "maxX": -470.5,
-          "maxY": -401
+          "maxY": -311.6827385414581
         },
         "centroid": {
-          "x": -470.5,
-          "y": -401
+          "x": -700.6118801690609,
+          "y": -356.34136927072905
         },
-        "computedAt": 1796506087931,
+        "computedAt": 1796506103062,
         "truncated": false
       }
     }
@@ -827,7 +909,7 @@
         }
       ],
       "text": "Graph: World isn't real? (d1e2eee4-e86b-499d-843c-93f81f709f83)\nNodes (2 total):\n- World isn't real? [12b464c6-2d82-4202-9928-c02f5c9fe8db]\n- Current fucking mysteries [d71950b6-ccf3-439b-a88c-208844d2c123]\n\nEdges (1 total):\n- Current fucking mysteries → World isn't real? (base-connection-prototype)",
-      "computedAt": 1796506087931
+      "computedAt": 1796506103062
     },
     "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1": {
       "id": "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1",
@@ -841,27 +923,32 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: AJ saying the world is a dream (0cd8a44b-5c7f-4219-bda7-0b839f3d86a1)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1796506087931
+      "computedAt": 1796506103062
     },
     "30acaa97-310f-46cd-a8fa-30a2ad0d8f37": {
       "id": "30acaa97-310f-46cd-a8fa-30a2ad0d8f37",
       "name": "Lore implications",
       "description": "",
-      "nodeCount": 1,
+      "nodeCount": 2,
       "edgeCount": 0,
       "density": 0,
-      "quality": "single",
-      "score": 10,
+      "quality": "disconnected",
+      "score": 5,
       "nodes": [
         {
           "id": "d952954f-eecb-4891-8765-ba00497ae9e5",
           "prototypeId": "a5534687-289f-45e7-b91c-4a8f6cf1f404",
           "name": "AJ saying the world is a dream"
+        },
+        {
+          "id": "cc70e89d-970d-4229-880b-58884b527628",
+          "prototypeId": "f33394f2-924e-4139-9f24-e82ac969a764",
+          "name": "catherine is a vampire, supposed to be extinct?"
         }
       ],
       "edges": [],
-      "text": "Graph: Lore implications (30acaa97-310f-46cd-a8fa-30a2ad0d8f37)\nNodes (1 total):\n- AJ saying the world is a dream [d952954f-eecb-4891-8765-ba00497ae9e5]\n\nEdges (0 total):",
-      "computedAt": 1796506087931
+      "text": "Graph: Lore implications (30acaa97-310f-46cd-a8fa-30a2ad0d8f37)\nNodes (2 total):\n- AJ saying the world is a dream [d952954f-eecb-4891-8765-ba00497ae9e5]\n- catherine is a vampire, supposed to be extinct? [cc70e89d-970d-4229-880b-58884b527628]\n\nEdges (0 total):",
+      "computedAt": 1796506103062
     }
   },
   "edgePrototypes": {
