@@ -249,8 +249,8 @@
   "format": "redstring-v4.1.0",
   "metadata": {
     "version": "4.1.0",
-    "created": "2026-12-05T21:25:07.911Z",
-    "modified": "2026-12-05T21:25:07.911Z",
+    "created": "2026-12-05T21:25:27.910Z",
+    "modified": "2026-12-05T21:25:27.910Z",
     "universeSlug": "chicken-s-bs",
     "title": "World isn't real?",
     "description": "",
@@ -327,7 +327,7 @@
         "redstring:createdAt": "2026-12-05T21:23:02.443Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-05T21:25:07.911Z"
+          "redstring:lastViewed": "2026-12-05T21:25:27.910Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -402,7 +402,7 @@
         "redstring:createdAt": "2026-12-05T21:23:53.710Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-05T21:25:07.911Z"
+          "redstring:lastViewed": "2026-12-05T21:25:27.910Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -448,7 +448,7 @@
           "base-thing-prototype"
         ],
         "redstring:edgeIds": [
-          "850f3611-b056-4c43-806f-d63ecb8a20ae"
+          "07c9c02a-d598-46bf-8d0a-16bf94d5b673"
         ],
         "redstring:directed": true,
         "redstring:color": "#8B0000",
@@ -498,8 +498,8 @@
         },
         "redstring:groups": {},
         "redstring:edges": {
-          "850f3611-b056-4c43-806f-d63ecb8a20ae": {
-            "id": "850f3611-b056-4c43-806f-d63ecb8a20ae",
+          "07c9c02a-d598-46bf-8d0a-16bf94d5b673": {
+            "id": "07c9c02a-d598-46bf-8d0a-16bf94d5b673",
             "sourceId": "12b464c6-2d82-4202-9928-c02f5c9fe8db",
             "destinationId": "22bfadff-5d70-4f34-9844-5933f22bc835",
             "typeNodeId": "base-connection-prototype",
@@ -611,7 +611,7 @@
           "x": -235.7099605560303,
           "y": -26.75
         },
-        "computedAt": 1796505907911,
+        "computedAt": 1796505927910,
         "truncated": false
       }
     },
@@ -622,7 +622,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1796505907911,
+        "computedAt": 1796505927910,
         "truncated": false
       }
     }
@@ -651,7 +651,7 @@
       ],
       "edges": [
         {
-          "id": "850f3611-b056-4c43-806f-d63ecb8a20ae",
+          "id": "07c9c02a-d598-46bf-8d0a-16bf94d5b673",
           "from": "12b464c6-2d82-4202-9928-c02f5c9fe8db",
           "to": "22bfadff-5d70-4f34-9844-5933f22bc835",
           "type": "base-connection-prototype",
@@ -660,7 +660,7 @@
         }
       ],
       "text": "Graph: World isn't real? (d1e2eee4-e86b-499d-843c-93f81f709f83)\nNodes (2 total):\n- World isn't real? [12b464c6-2d82-4202-9928-c02f5c9fe8db]\n- AJ saying the world is a dream [22bfadff-5d70-4f34-9844-5933f22bc835]\n\nEdges (1 total):\n- World isn't real? → AJ saying the world is a dream (base-connection-prototype)",
-      "computedAt": 1796505907911
+      "computedAt": 1796505927910
     },
     "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1": {
       "id": "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1",
@@ -674,7 +674,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: AJ saying the world is a dream (0cd8a44b-5c7f-4219-bda7-0b839f3d86a1)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1796505907911
+      "computedAt": 1796505927910
     }
   },
   "edgePrototypes": {
