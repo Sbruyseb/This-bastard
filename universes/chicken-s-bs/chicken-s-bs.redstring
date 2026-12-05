@@ -249,10 +249,10 @@
   "format": "redstring-v4.1.0",
   "metadata": {
     "version": "4.1.0",
-    "created": "2026-12-05T21:23:22.910Z",
-    "modified": "2026-12-05T21:23:22.910Z",
+    "created": "2026-12-05T21:23:58.388Z",
+    "modified": "2026-12-05T21:23:58.388Z",
     "universeSlug": "chicken-s-bs",
-    "title": "Thing",
+    "title": "World isn't real?",
     "description": "",
     "domain": null,
     "userURIs": null,
@@ -293,13 +293,13 @@
           "skos:Concept"
         ],
         "@id": "urn:redstring:id:base-thing-prototype",
-        "rdfs:label": "Thing",
+        "rdfs:label": "World isn't real?",
         "rdfs:comment": "The base type for all things. Things are nodes, ideas, nouns, concepts, objects, whatever you want them to be. They will always be at the bottom of the abstraction stack. They are the \"atoms\" of your Redstring universe.",
-        "skos:prefLabel": "Thing",
+        "skos:prefLabel": "World isn't real?",
         "skos:inScheme": {
           "@id": "urn:redstring:scheme"
         },
-        "name": "Thing",
+        "name": "World isn't real?",
         "description": "The base type for all things. Things are nodes, ideas, nouns, concepts, objects, whatever you want them to be. They will always be at the bottom of the abstraction stack. They are the \"atoms\" of your Redstring universe.",
         "rdfs:seeAlso": [
           "https://en.wikipedia.org/wiki/Thing",
@@ -327,7 +327,7 @@
         "redstring:createdAt": "2026-12-05T21:23:02.443Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-05T21:23:22.910Z"
+          "redstring:lastViewed": "2026-12-05T21:23:58.388Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -361,6 +361,75 @@
             "@id": "http://www.wikidata.org/entity/Q12452291"
           }
         ]
+      },
+      "a5534687-289f-45e7-b91c-4a8f6cf1f404": {
+        "@type": [
+          "redstring:Prototype",
+          "rdfs:Class",
+          "schema:Thing",
+          "skos:Concept"
+        ],
+        "@id": "urn:uuid:a5534687-289f-45e7-b91c-4a8f6cf1f404",
+        "rdfs:label": "AJ saying the world is a dream",
+        "rdfs:comment": "",
+        "skos:prefLabel": "AJ saying the world is a dream",
+        "skos:inScheme": {
+          "@id": "urn:redstring:scheme"
+        },
+        "name": "AJ saying the world is a dream",
+        "description": "",
+        "rdfs:seeAlso": [
+          "https://en.wikipedia.org/wiki/AJ%20Lee"
+        ],
+        "rdfs:isDefinedBy": {
+          "@id": "https://redstring.io"
+        },
+        "rdfs:subClassOf": null,
+        "owl:equivalentClass": [],
+        "redstring:spatialContext": {
+          "redstring:xCoordinate": 0,
+          "redstring:yCoordinate": 0,
+          "redstring:spatialScale": 1
+        },
+        "redstring:visualProperties": {
+          "redstring:cognitiveColor": "#8B0000"
+        },
+        "redstring:definitionGraphIds": [
+          "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1"
+        ],
+        "redstring:typeNodeId": null,
+        "redstring:citations": [],
+        "redstring:createdAt": "2026-12-05T21:23:53.710Z",
+        "redstring:cognitiveProperties": {
+          "redstring:bookmarked": true,
+          "redstring:lastViewed": "2026-12-05T21:23:58.388Z"
+        },
+        "redstring:abstractionChains": {
+          "Generalization Axis": [
+            "a5534687-289f-45e7-b91c-4a8f6cf1f404",
+            "base-thing-prototype"
+          ]
+        },
+        "redstring:agentConfig": null,
+        "redstring:semanticMetadata": {
+          "linkConfirmations": {
+            "https://en.wikipedia.org/wiki/AJ%20Lee": {
+              "state": "auto",
+              "by": "auto",
+              "at": "2026-12-05T21:23:56.716Z"
+            }
+          }
+        },
+        "skos:closeMatch": [
+          {
+            "@id": "https://en.wikipedia.org/wiki/AJ%20Lee"
+          }
+        ],
+        "skos:broader": [
+          {
+            "@id": "urn:redstring:id:base-thing-prototype"
+          }
+        ]
       }
     }
   },
@@ -373,13 +442,28 @@
       "d1e2eee4-e86b-499d-843c-93f81f709f83": {
         "@type": "redstring:SpatialGraph",
         "@id": "urn:uuid:d1e2eee4-e86b-499d-843c-93f81f709f83",
-        "rdfs:label": "Thing",
+        "rdfs:label": "World isn't real?",
         "rdfs:comment": "",
         "redstring:definingNodeIds": [
           "base-thing-prototype"
         ],
         "redstring:edgeIds": [],
         "redstring:directed": true,
+        "redstring:color": "#8B0000",
+        "redstring:instances": {},
+        "redstring:groups": {},
+        "redstring:edges": {}
+      },
+      "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1": {
+        "@type": "redstring:SpatialGraph",
+        "@id": "urn:uuid:0cd8a44b-5c7f-4219-bda7-0b839f3d86a1",
+        "rdfs:label": "AJ saying the world is a dream",
+        "rdfs:comment": "",
+        "redstring:definingNodeIds": [
+          "a5534687-289f-45e7-b91c-4a8f6cf1f404"
+        ],
+        "redstring:edgeIds": [],
+        "redstring:directed": false,
         "redstring:color": "#8B0000",
         "redstring:instances": {},
         "redstring:groups": {},
@@ -402,10 +486,12 @@
   "userInterface": {
     "@type": "redstring:UserInterfaceState",
     "redstring:openGraphIds": [
-      "d1e2eee4-e86b-499d-843c-93f81f709f83"
+      "d1e2eee4-e86b-499d-843c-93f81f709f83",
+      "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1"
     ],
     "redstring:savedNodeIds": [
-      "base-thing-prototype"
+      "base-thing-prototype",
+      "a5534687-289f-45e7-b91c-4a8f6cf1f404"
     ],
     "redstring:savedGraphIds": [],
     "redstring:wizardPlansByConversation": {},
@@ -420,7 +506,18 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1796505802910,
+        "computedAt": 1796505838388,
+        "truncated": false
+      }
+    },
+    "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1": {
+      "nodes": {},
+      "metadata": {
+        "nodeCount": 0,
+        "edgeCount": 0,
+        "boundingBox": null,
+        "centroid": null,
+        "computedAt": 1796505838388,
         "truncated": false
       }
     }
@@ -428,7 +525,7 @@
   "graphSummaries": {
     "d1e2eee4-e86b-499d-843c-93f81f709f83": {
       "id": "d1e2eee4-e86b-499d-843c-93f81f709f83",
-      "name": "Thing",
+      "name": "World isn't real?",
       "description": "",
       "nodeCount": 0,
       "edgeCount": 0,
@@ -437,8 +534,22 @@
       "score": 0,
       "nodes": [],
       "edges": [],
-      "text": "Graph: Thing (d1e2eee4-e86b-499d-843c-93f81f709f83)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1796505802910
+      "text": "Graph: World isn't real? (d1e2eee4-e86b-499d-843c-93f81f709f83)\nNodes (0 total):\n\nEdges (0 total):",
+      "computedAt": 1796505838388
+    },
+    "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1": {
+      "id": "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1",
+      "name": "AJ saying the world is a dream",
+      "description": "",
+      "nodeCount": 0,
+      "edgeCount": 0,
+      "density": 0,
+      "quality": "empty",
+      "score": 0,
+      "nodes": [],
+      "edges": [],
+      "text": "Graph: AJ saying the world is a dream (0cd8a44b-5c7f-4219-bda7-0b839f3d86a1)\nNodes (0 total):\n\nEdges (0 total):",
+      "computedAt": 1796505838388
     }
   },
   "edgePrototypes": {
