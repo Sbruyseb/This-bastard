@@ -250,7 +250,7 @@
   "metadata": {
     "version": "4.1.0",
     "created": "2026-12-05T21:30:07.910Z",
-    "modified": "2026-12-12T20:31:47.460Z",
+    "modified": "2026-12-12T20:31:57.463Z",
     "universeSlug": "chicken-s-bs",
     "title": "World isn't fucking real",
     "description": "",
@@ -326,7 +326,7 @@
         "redstring:createdAt": "2026-12-05T21:23:02.443Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -400,7 +400,7 @@
         "redstring:createdAt": "2026-12-05T21:23:53.710Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -468,7 +468,7 @@
         "redstring:createdAt": "2026-12-05T21:26:01.111Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -539,7 +539,7 @@
         "redstring:createdAt": "2026-12-05T21:27:31.515Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -606,7 +606,7 @@
         "redstring:createdAt": "2026-12-05T21:28:10.535Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -659,7 +659,7 @@
         "redstring:createdAt": "2026-12-05T21:29:22.399Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -717,7 +717,7 @@
         "redstring:createdAt": "2026-12-05T21:29:39.852Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -781,7 +781,7 @@
         "redstring:createdAt": "2026-12-05T21:30:01.034Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -837,7 +837,7 @@
         "redstring:createdAt": "2026-12-05T21:40:33.210Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": false,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -906,7 +906,7 @@
         "redstring:createdAt": "2026-12-05T21:41:02.167Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -963,7 +963,7 @@
         "redstring:createdAt": "2026-12-05T21:42:20.863Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": false,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1066,7 +1066,7 @@
         "redstring:createdAt": "2026-12-05T21:42:20.865Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1127,7 +1127,7 @@
         "redstring:createdAt": "2026-12-05T21:43:40.980Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1240,7 +1240,7 @@
         "redstring:createdAt": "2026-12-05T21:43:40.981Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1296,7 +1296,7 @@
         "redstring:createdAt": "2026-12-05T21:45:43.230Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1362,7 +1362,7 @@
         "redstring:createdAt": "2026-12-05T21:46:12.475Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1421,7 +1421,7 @@
         "redstring:createdAt": "2026-12-05T21:59:46.926Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1498,7 +1498,7 @@
         "redstring:createdAt": "2026-12-05T22:00:29.728Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1564,7 +1564,7 @@
         "redstring:createdAt": "2026-12-05T22:03:26.772Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1623,7 +1623,7 @@
         "redstring:createdAt": "2026-12-05T22:06:22.008Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1699,7 +1699,7 @@
         "redstring:createdAt": "2026-12-05T22:06:34.872Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1770,7 +1770,7 @@
         "redstring:createdAt": "2026-12-05T22:07:07.236Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": false,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1843,7 +1843,7 @@
         "redstring:createdAt": "2026-12-05T22:07:12.694Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": false,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1926,7 +1926,7 @@
         "redstring:createdAt": "2026-12-05T22:10:31.433Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": false,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1979,7 +1979,7 @@
         "redstring:createdAt": "2026-12-05T22:41:22.269Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": false,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2033,7 +2033,7 @@
         "redstring:createdAt": "2026-12-05T22:42:41.126Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2086,7 +2086,7 @@
         "redstring:createdAt": "2026-12-05T22:43:17.075Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2153,7 +2153,7 @@
         "redstring:createdAt": "2026-12-12T19:53:17.862Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2207,7 +2207,7 @@
         "redstring:createdAt": "2026-12-12T19:53:45.138Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2263,7 +2263,7 @@
         "redstring:createdAt": "2026-12-12T19:54:05.476Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2336,7 +2336,7 @@
         "redstring:createdAt": "2026-12-12T19:54:34.402Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2403,7 +2403,7 @@
         "redstring:createdAt": "2026-12-12T19:56:00.366Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2459,7 +2459,7 @@
         "redstring:createdAt": "2026-12-12T19:56:13.984Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2528,7 +2528,7 @@
         "redstring:createdAt": "2026-12-12T19:57:44.389Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2598,7 +2598,7 @@
         "redstring:createdAt": "2026-12-12T19:58:36.310Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2665,7 +2665,7 @@
         "redstring:createdAt": "2026-12-12T20:18:37.354Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2719,7 +2719,7 @@
         "redstring:createdAt": "2026-12-12T20:19:51.783Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2773,7 +2773,7 @@
         "redstring:createdAt": "2026-12-12T20:28:54.276Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2825,7 +2825,7 @@
         "redstring:createdAt": "2026-12-12T20:30:08.990Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2857,7 +2857,9 @@
         },
         "name": "Nova goes to his locker",
         "description": "",
-        "rdfs:seeAlso": [],
+        "rdfs:seeAlso": [
+          "https://en.wikipedia.org/wiki/Barry%20Ackroyd"
+        ],
         "rdfs:isDefinedBy": {
           "@id": "https://redstring.io"
         },
@@ -2879,7 +2881,7 @@
         "redstring:createdAt": "2026-12-12T20:31:32.158Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-12-12T20:31:47.459Z"
+          "redstring:lastViewed": "2026-12-12T20:31:57.462Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -2888,7 +2890,20 @@
           ]
         },
         "redstring:agentConfig": null,
-        "redstring:semanticMetadata": null,
+        "redstring:semanticMetadata": {
+          "linkConfirmations": {
+            "https://en.wikipedia.org/wiki/Barry%20Ackroyd": {
+              "state": "auto",
+              "by": "auto",
+              "at": "2026-12-12T20:31:51.250Z"
+            }
+          }
+        },
+        "skos:closeMatch": [
+          {
+            "@id": "https://en.wikipedia.org/wiki/Barry%20Ackroyd"
+          }
+        ],
         "skos:broader": [
           {
             "@id": "urn:redstring:id:base-thing-prototype"
@@ -4426,7 +4441,7 @@
           "x": -430.8717985348725,
           "y": -124.92775967286616
         },
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4437,7 +4452,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4493,7 +4508,7 @@
           "x": 2624.067329876744,
           "y": 201.93288202509663
         },
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4504,7 +4519,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4515,7 +4530,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4526,7 +4541,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4582,7 +4597,7 @@
           "x": -243.45512034098306,
           "y": 263.3333333333333
         },
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4593,7 +4608,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4604,7 +4619,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4615,7 +4630,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4626,7 +4641,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4637,7 +4652,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4648,7 +4663,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4659,7 +4674,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4670,7 +4685,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4744,7 +4759,7 @@
           "x": -1241.3292337459986,
           "y": -1667.5
         },
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     },
@@ -4755,7 +4770,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1797107507459,
+        "computedAt": 1797107517462,
         "truncated": false
       }
     }
@@ -4819,7 +4834,7 @@
         }
       ],
       "text": "Graph: Current fucking mysteries (d1e2eee4-e86b-499d-843c-93f81f709f83)\nNodes (4 total):\n- World isn't fucking real [d71950b6-ccf3-439b-a88c-208844d2c123]\n- Soul 2 [81048248-0d59-4527-b5c5-f58f4cced866]\n- Current fucking mysteries [12b464c6-2d82-4202-9928-c02f5c9fe8db]\n- The Destroyer [cb32891d-4fff-4355-aa21-da72a86c9c8e]\n\nEdges (3 total):\n- Current fucking mysteries → World isn't fucking real (base-connection-prototype)\n- Current fucking mysteries → Soul 2 (base-connection-prototype)\n- Current fucking mysteries → The Destroyer (base-connection-prototype)",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1": {
       "id": "0cd8a44b-5c7f-4219-bda7-0b839f3d86a1",
@@ -4833,7 +4848,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: AJ saying the world is a dream (0cd8a44b-5c7f-4219-bda7-0b839f3d86a1)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "30acaa97-310f-46cd-a8fa-30a2ad0d8f37": {
       "id": "30acaa97-310f-46cd-a8fa-30a2ad0d8f37",
@@ -4927,7 +4942,7 @@
         }
       ],
       "text": "Graph: Lore implications (30acaa97-310f-46cd-a8fa-30a2ad0d8f37)\nNodes (6 total):\n- catherine is a vampire, supposed to be extinct? [cc70e89d-970d-4229-880b-58884b527628]\n- AJ saying the world is a dream [8744113f-aab5-4057-9535-ac4405a4fedc]\n- Soul's dream [e9a002c2-8d35-4f21-a64b-f06e01871ef3]\n- Weylin Mar's bs [instance-1796507020981-5mzch2zvp]\n- Maria's existence in soul's dream. Not Eve? [56a37711-5b79-43ff-b336-1dcdff6e86c7]\n- Eve's mirror [712ae819-17e1-4bee-957a-1a2feba644b9]\n\nEdges (6 total):\n- AJ saying the world is a dream → catherine is a vampire, supposed to be extinct? (base-connection-prototype)\n- AJ saying the world is a dream → Soul's dream (base-connection-prototype)\n- Soul's dream → Weylin Mar's bs (base-connection-prototype)\n- Soul's dream → Maria's existence in soul's dream. Not Eve? (base-connection-prototype)\n- Eve's mirror → AJ saying the world is a dream (base-connection-prototype)\n- Eve's mirror → Weylin Mar's bs (base-connection-prototype)",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "efacb3f6-32b7-40d2-9bfb-b5af609bf2a4": {
       "id": "efacb3f6-32b7-40d2-9bfb-b5af609bf2a4",
@@ -4941,7 +4956,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Soul 2 (efacb3f6-32b7-40d2-9bfb-b5af609bf2a4)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "bd86c202-e4d5-408e-8516-2be88d186692": {
       "id": "bd86c202-e4d5-408e-8516-2be88d186692",
@@ -4955,7 +4970,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Everyone including Weylin Mar Forgot them? (bd86c202-e4d5-408e-8516-2be88d186692)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "21145abd-76a6-4df0-aa71-4749e0f02adb": {
       "id": "21145abd-76a6-4df0-aa71-4749e0f02adb",
@@ -4969,7 +4984,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Everyone forgot them (21145abd-76a6-4df0-aa71-4749e0f02adb)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "fae8c591-0359-4f26-8698-200859759fa9": {
       "id": "fae8c591-0359-4f26-8698-200859759fa9",
@@ -5063,7 +5078,7 @@
         }
       ],
       "text": "Graph: Somehow causes the end of all (fae8c591-0359-4f26-8698-200859759fa9)\nNodes (6 total):\n- Glorp's future vision [a651d807-bd80-4332-ae6c-79105671b69f]\n- Soul [f87b6007-d1a4-4170-80db-19d947b996b6]\n- Jack [7e39bacb-bb23-424b-9b29-d3963dfac93b]\n- The Destroyer [d7c46da8-5185-46ed-b626-a23dc8828a24]\n- despair? [70f13c5a-3727-4d85-8d78-181513f2ab3f]\n- Soul's dream [a28fd236-a4a0-4566-8e3d-d2a579054673]\n\nEdges (6 total):\n- Glorp's future vision → Jack (base-connection-prototype)\n- Glorp's future vision → The Destroyer (base-connection-prototype)\n- Soul → The Destroyer (base-connection-prototype)\n- Soul → Soul's dream (base-connection-prototype)\n- Soul's dream → despair? (base-connection-prototype)\n- The Destroyer → despair? (base-connection-prototype)",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "b7f08b2f-124d-410b-9ed5-60a062751f94": {
       "id": "b7f08b2f-124d-410b-9ed5-60a062751f94",
@@ -5077,7 +5092,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Glorp's future vision (b7f08b2f-124d-410b-9ed5-60a062751f94)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "f126ac45-91c9-449f-abc8-f804db129971": {
       "id": "f126ac45-91c9-449f-abc8-f804db129971",
@@ -5091,7 +5106,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Soul (f126ac45-91c9-449f-abc8-f804db129971)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "e379f0c5-0840-4da7-80fd-899c1e18e686": {
       "id": "e379f0c5-0840-4da7-80fd-899c1e18e686",
@@ -5105,7 +5120,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Conversation between Onyx and Nevara (e379f0c5-0840-4da7-80fd-899c1e18e686)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "f811c8f8-99fd-4831-a5ec-1adef2f5d7a2": {
       "id": "f811c8f8-99fd-4831-a5ec-1adef2f5d7a2",
@@ -5119,7 +5134,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Weylin Mar's bs (f811c8f8-99fd-4831-a5ec-1adef2f5d7a2)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "588b9b2b-d7a2-4dba-8026-6f968e14249a": {
       "id": "588b9b2b-d7a2-4dba-8026-6f968e14249a",
@@ -5133,7 +5148,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: World isn't fucking real (588b9b2b-d7a2-4dba-8026-6f968e14249a)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "02ad7b5d-b9b9-49aa-a5f4-71c324aa9a55": {
       "id": "02ad7b5d-b9b9-49aa-a5f4-71c324aa9a55",
@@ -5147,7 +5162,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Somehow friends? (02ad7b5d-b9b9-49aa-a5f4-71c324aa9a55)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "80fe7264-b999-44b7-80b7-b1330e6c4e5b": {
       "id": "80fe7264-b999-44b7-80b7-b1330e6c4e5b",
@@ -5161,7 +5176,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Saw through Eve's mirror (80fe7264-b999-44b7-80b7-b1330e6c4e5b)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "a17dd2ff-3cf5-4e12-abdf-1fe2a5b7bac3": {
       "id": "a17dd2ff-3cf5-4e12-abdf-1fe2a5b7bac3",
@@ -5175,7 +5190,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: The Destroyer (a17dd2ff-3cf5-4e12-abdf-1fe2a5b7bac3)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "31ab7ef2-86fb-46d0-bf1e-331e98f2df8f": {
       "id": "31ab7ef2-86fb-46d0-bf1e-331e98f2df8f",
@@ -5300,7 +5315,7 @@
         }
       ],
       "text": "Graph: Soul's dream (31ab7ef2-86fb-46d0-bf1e-331e98f2df8f)\nNodes (9 total):\n- Soul/Riven wakes up, screen glitches after the torture night [3ba41b0f-a3cc-4d87-878e-b3008c35f6dd]\n- Soul glitches? [f7a19379-fcf3-4484-86f3-5e715f1ac0c7]\n- Robotic fucking voice? [4455ae15-0ac2-4db7-a385-235f66fe08d3]\n- Soul's parents are replaced by elves? [acb9fe93-856c-47bf-aa4e-cad2361799c6]\n- Freya is also erased! [cc07cf31-87fc-4e13-bf78-5fdc28a427a4]\n- Tiefling woman sitting next to nova, them smiling, then glitches and disappears [8d4e64f2-9350-4284-a5a1-98bbf076fbaf]\n- Red dragon war/Championship might have been a ploy by elves? [04c23d8b-c5e9-4462-b20e-2d7b426676c5]\n- Nova has some sort of despair and going into flames? [ed8b7eb9-adbd-4f0b-9729-aaeacadb25c9]\n- Nova goes to his locker [02fe5949-e640-4fb2-b460-86a4c98323e6]\n\nEdges (8 total):\n- Soul glitches? → Soul/Riven wakes up, screen glitches after the torture night (base-connection-prototype)\n- Soul glitches? → Robotic fucking voice? (base-connection-prototype)\n- Robotic fucking voice? → Soul/Riven wakes up, screen glitches after the torture night (base-connection-prototype)\n- Robotic fucking voice? → Soul's parents are replaced by elves? (base-connection-prototype)\n- Robotic fucking voice? → Freya is also erased! (base-connection-prototype)\n- Soul glitches? → Tiefling woman sitting next to nova, them smiling, then glitches and disappears (base-connection-prototype)\n- Nova has some sort of despair and going into flames? → Red dragon war/Championship might have been a ploy by elves? (base-connection-prototype)\n- Nova has some sort of despair and going into flames? → Nova goes to his locker (base-connection-prototype)",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     },
     "cd97002a-2a2a-4e49-8967-f0314158953c": {
       "id": "cd97002a-2a2a-4e49-8967-f0314158953c",
@@ -5314,7 +5329,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: glitches (cd97002a-2a2a-4e49-8967-f0314158953c)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1797107507459
+      "computedAt": 1797107517462
     }
   },
   "edgePrototypes": {
